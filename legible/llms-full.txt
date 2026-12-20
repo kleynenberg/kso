@@ -1,0 +1,4 @@
+# legible
+> eurostars partner search and concept note. no common ground, no provenance. no provenance, no solution. en in ons geval, daarna: no trade.
+- [pdf](https://kso.kleynenberg.com/legible/legible-eurostars-partner-search-final.pdf): 20 december 2026, sha-256 9b0c9495901a15bbb8ccbe072ff9263ea233dfca8d68dd4933e8deec15887757
+- apply: apply@kleynenberg.com

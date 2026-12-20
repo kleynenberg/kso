@@ -8,3 +8,6 @@ User-agent: *
 Allow: /
 
 Sitemap: https://kso.kleynenberg.com/sitemap.xml
+
+User-agent: *
+Disallow: /legible/
